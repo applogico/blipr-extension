@@ -24,7 +24,8 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          # semantic-release 26 needs Node 26.13 or newer.
+          node-version: 26
           cache: npm
       - run: npm ci
       # Only reached when a release is actually due: semantic-release writes
