@@ -25,13 +25,13 @@
     "chrome-webstore-upload-cli": "4.0.2",
     "esbuild": "^0.28.2",
     "eslint": "^10.16.0",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "prettier": "^3.10.2",
-    "semantic-release": "^26.0.1",
+    "semantic-release": "^26.0.2",
     "typescript": "^5.7.2",
-    "typescript-eslint": "^8.74.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2",
-    "web-ext": "^10.9.0"
+    "web-ext": "^10.10.0"
   },
   "dependencies": {
     "@blipr/js": "^0.3.0",
