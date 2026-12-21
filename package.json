@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.0",
     "@types/webextension-polyfill": "^0.12.6",
     "chrome-webstore-upload-cli": "4.0.2",
     "esbuild": "^0.28.2",
