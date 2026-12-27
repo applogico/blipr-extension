@@ -36,5 +36,13 @@
   "dependencies": {
     "@blipr/js": "^0.3.0",
     "webextension-polyfill": "^0.12.0"
+  },
+  "overrides": {
+    "cheerio": {
+      "parse5": "^8.1.1"
+    },
+    "multimatch": {
+      "minimatch": "^11.0.8"
+    }
   }
 }
